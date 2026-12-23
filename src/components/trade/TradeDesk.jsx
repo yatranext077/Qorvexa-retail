@@ -80,10 +80,8 @@ export function TradeDesk() {
 
           <div className="contact-cards">
             <div className="contact-pill">
-              <strong>Company &amp; CIN</strong>
-              <span>
-                {COMPANY_INFO.legalName} &bull; {COMPANY_INFO.cin}
-              </span>
+              <strong>Company</strong>
+              <span>{COMPANY_INFO.legalName}</span>
             </div>
             <div className="contact-pill">
               <strong>Email &amp; Mobile</strong>

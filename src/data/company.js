@@ -3,34 +3,32 @@ export const COMPANY_INFO = {
   legalName: "QORVEXA RETAIL PRIVATE LIMITED",
   email: "QORVEXARETAILPVTLTDGGN@GMAIL.COM",
   phone: "+91 7428307774",
-  incorporationDate: "24/09/2026",
-  cin: "U47912HR2026PTC150919",
   gstNumber: "",
   pan: "",
   registeredAddress:
     "317A, Tower B, Spaze -1, Tech Park, Gurgaon, Haryana, India, 122018",
   branchAddress:
     "317A, Tower B, Spaze -1, Tech Park, Gurgaon, Haryana, India, 122018",
-  directors: [
+  tradingDesks: [
     {
-      name: "SADHNA SINGH",
-      role: "Director",
-      din: "10868539",
-      email: "QORVEXARETAILPVTLTDGGN@GMAIL.COM",
-      mobile: "7428307774",
-      pan: "",
-      dob: "",
-      fatherName: ""
+      id: "procurement-desk",
+      name: "Procurement & Sourcing Desk",
+      badge: "Farm & FPO",
+      focus: "Direct Farm, FPO & Aggregator Sourcing",
+      coverage: "Grains, Pulses, Oilseeds, Spices & Agri-Inputs",
+      settlement: "Digital Weighbridge & Prompt Bank Settlement",
+      mobile: "+91 7428307774",
+      email: "QORVEXARETAILPVTLTDGGN@GMAIL.COM"
     },
     {
-      name: "DHARMENDRA KUMAR SINGH",
-      role: "Director",
-      din: "10868540",
-      email: "QORVEXARETAILPVTLTDGGN@GMAIL.COM",
-      mobile: "7428307774",
-      pan: "",
-      dob: "",
-      fatherName: ""
+      id: "commercial-desk",
+      name: "Commercial Supply & Logistics Desk",
+      badge: "Bulk Dispatch",
+      focus: "Mills, Processors, Feed Plants & Export Buyers",
+      coverage: "25kg / 50kg PP, Jute, 1 MT Jumbo & Loose Bulk",
+      settlement: "Pre-Dispatch Moisture, Purity & Lab Inspection",
+      mobile: "+91 7428307774",
+      email: "QORVEXARETAILPVTLTDGGN@GMAIL.COM"
     }
   ]
 };

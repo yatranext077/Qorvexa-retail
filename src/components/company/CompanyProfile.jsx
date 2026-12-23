@@ -6,18 +6,17 @@ export function CompanyProfile() {
     <section className="section section-corporate" id="company-profile">
       <div className="container">
         <SectionHeader
-          eyebrow="Corporate Identity &amp; Leadership"
+          eyebrow="Corporate Identity &amp; Trade Operations"
           title={COMPANY_INFO.legalName}
-          description="Registered corporate details, office locations, and board of directors operating our agricultural commodity trading platform."
+          description="Registered corporate details, office locations, and dedicated trading desks operating our agricultural commodity trading platform."
         />
 
         <div className="company-layout">
           <div className="company-card">
             <div className="company-card-head">
               <div>
-                <h3>Company Registration &amp; Offices</h3>
+                <h3>Company Profile &amp; Offices</h3>
               </div>
-              <span className="cin-pill">CIN: {COMPANY_INFO.cin}</span>
             </div>
 
             <div className="company-meta-grid">
@@ -26,16 +25,16 @@ export function CompanyProfile() {
                 <strong>{COMPANY_INFO.legalName}</strong>
               </div>
               <div className="meta-box">
-                <span>Date of Incorporation</span>
-                <strong>{COMPANY_INFO.incorporationDate}</strong>
-              </div>
-              <div className="meta-box">
                 <span>Official Email</span>
                 <strong>{COMPANY_INFO.email}</strong>
               </div>
               <div className="meta-box">
-                <span>Company CIN</span>
-                <strong>{COMPANY_INFO.cin}</strong>
+                <span>Contact Mobile</span>
+                <strong>{COMPANY_INFO.phone}</strong>
+              </div>
+              <div className="meta-box">
+                <span>Core Business</span>
+                <strong>Buy &amp; Sell of Agro Commodities</strong>
               </div>
               {COMPANY_INFO.gstNumber && (
                 <div className="meta-box">
@@ -60,22 +59,28 @@ export function CompanyProfile() {
             </div>
           </div>
 
-          <div className="directors-stack">
-            {COMPANY_INFO.directors.map((director) => (
-              <article className="director-card" key={director.din}>
-                <div className="director-head">
-                  <h3>{director.name}</h3>
-                  <span className="din-badge">DIN: {director.din}</span>
+          <div className="desks-stack">
+            {COMPANY_INFO.tradingDesks.map((desk) => (
+              <article className="desk-card" key={desk.id}>
+                <div className="desk-head">
+                  <h3>{desk.name}</h3>
+                  <span className="desk-badge">{desk.badge}</span>
                 </div>
-                <div className="director-details">
+                <div className="desk-details">
                   <div>
-                    Role: <strong>{director.role}</strong>
+                    Focus: <strong>{desk.focus}</strong>
                   </div>
                   <div>
-                    Mobile: <strong>{director.mobile}</strong>
+                    Coverage: <strong>{desk.coverage}</strong>
                   </div>
                   <div>
-                    Email: <strong>{director.email}</strong>
+                    Assurance: <strong>{desk.settlement}</strong>
+                  </div>
+                  <div>
+                    Mobile: <strong>{desk.mobile}</strong>
+                  </div>
+                  <div>
+                    Email: <strong>{desk.email}</strong>
                   </div>
                 </div>
               </article>

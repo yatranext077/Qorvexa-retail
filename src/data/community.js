@@ -76,6 +76,6 @@ export const FAQS = [
     id: "faq-6",
     question: "Who operates this platform and how can we verify company credentials?",
     answer:
-      "This trading desk is operated by QORVEXA RETAIL PRIVATE LIMITED (CIN: U47912HR2026PTC150919, incorporated 24/09/2026), headquartered at 317A, Tower B, Spaze -1, Tech Park, Gurgaon, Haryana, India, 122018."
+      "This trading desk is operated by QORVEXA RETAIL PRIVATE LIMITED, headquartered at 317A, Tower B, Spaze -1, Tech Park, Gurgaon, Haryana, India, 122018."
   }
 ];

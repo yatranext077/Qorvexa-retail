@@ -13,7 +13,7 @@ export function AboutInfoBand({ onOpenInfoPage }) {
             description="We operate a transparent two-way agricultural marketplace: sourcing harvest lots directly from farmers and FPOs while supplying graded grains, pulses, oilseeds, spices, and inputs to commercial buyers."
           />
           <button type="button" className="btn btn-primary" onClick={onOpenInfoPage}>
-            Full Company &amp; Director Profile &rarr;
+            Full Company Profile &rarr;
           </button>
         </div>
 
@@ -42,10 +42,8 @@ export function AboutInfoBand({ onOpenInfoPage }) {
             <span className="pillar-badge">03 &bull; Governance</span>
             <h3>Verified Corporate Credentials</h3>
             <p>
-              Registered in Gurgaon, Haryana (CIN: <strong>{COMPANY_INFO.cin}</strong>,
-              incorporated <strong>{COMPANY_INFO.incorporationDate}</strong>), led by directors{" "}
-              <strong>{COMPANY_INFO.directors[0].name}</strong> and{" "}
-              <strong>{COMPANY_INFO.directors[1].name}</strong>.
+              Headquartered in Gurgaon, Haryana, operating transparent, quality-verified
+              procurement and bulk supply across core agricultural categories.
             </p>
           </article>
         </div>

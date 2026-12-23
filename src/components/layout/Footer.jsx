@@ -1,4 +1,5 @@
 import { COMPANY_INFO } from "@/data/company";
+import { BrandLogo } from "@/components/common/BrandLogo";
 
 export function Footer({ onNavigate }) {
   const handleHomeSection = (sectionId) => (event) => {
@@ -15,8 +16,13 @@ export function Footer({ onNavigate }) {
     <footer className="site-footer">
       <div className="container footer-grid">
         <div>
-          <strong className="footer-brand">{COMPANY_INFO.brandName}</strong>
-          <div className="footer-legal">{COMPANY_INFO.legalName}</div>
+          <div className="footer-brand-lockup">
+            <BrandLogo size={42} className="footer-brand-mark" />
+            <div>
+              <strong className="footer-brand">QORVEXA</strong>
+              <div className="footer-legal">RETAIL PRIVATE LIMITED</div>
+            </div>
+          </div>
           <p>
             {COMPANY_INFO.registeredAddress} &bull; Email: {COMPANY_INFO.email} &bull; Mob:{" "}
             {COMPANY_INFO.phone}
@@ -55,8 +61,8 @@ export function Footer({ onNavigate }) {
         <div>
           <h4>Corporate Info</h4>
           <ul>
-            <li>CIN: {COMPANY_INFO.cin}</li>
-            <li>Incorporated: {COMPANY_INFO.incorporationDate}</li>
+            <li>Gurgaon, Haryana, India</li>
+            <li>Buy &amp; Sell of Agro Commodities</li>
             <li>Grains, Pulses &amp; Oilseeds</li>
             <li>Spices &amp; Agri-Inputs</li>
           </ul>

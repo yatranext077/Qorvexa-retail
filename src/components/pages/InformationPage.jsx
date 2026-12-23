@@ -18,8 +18,8 @@ export function InformationPage({ onNavigateHome }) {
           <span className="eyebrow eyebrow-light">Corporate &amp; Trading Information</span>
           <h1>{COMPANY_INFO.legalName}</h1>
           <p className="info-banner-sub">
-            Complete company profile, registration credentials, board of directors, quality
-            protocols, and trading operations for our agricultural commodity business.
+            Complete company profile, registration credentials, trading desks, quality protocols,
+            and operations for our agricultural commodity business.
           </p>
           <div className="info-banner-actions">
             <button
@@ -50,18 +50,17 @@ export function InformationPage({ onNavigateHome }) {
       <section className="section section-corporate" id="company-details">
         <div className="container">
           <SectionHeader
-            eyebrow="Official Registration"
+            eyebrow="Official Profile"
             title="Company Profile &amp; Office Locations"
-            description="Verified corporate identity, incorporation record, registered office, and leadership directory."
+            description="Verified corporate identity, registered office, and trade operations directory."
           />
 
           <div className="company-layout">
             <div className="company-card">
               <div className="company-card-head">
                 <div>
-                  <h3>Corporate Registration</h3>
+                  <h3>Corporate Overview</h3>
                 </div>
-                <span className="cin-pill">CIN: {COMPANY_INFO.cin}</span>
               </div>
 
               <div className="company-meta-grid">
@@ -70,16 +69,8 @@ export function InformationPage({ onNavigateHome }) {
                   <strong>{COMPANY_INFO.legalName}</strong>
                 </div>
                 <div className="meta-box">
-                  <span>Date of Incorporation</span>
-                  <strong>{COMPANY_INFO.incorporationDate}</strong>
-                </div>
-                <div className="meta-box">
                   <span>Official Email</span>
                   <strong>{COMPANY_INFO.email}</strong>
-                </div>
-                <div className="meta-box">
-                  <span>Company CIN</span>
-                  <strong>{COMPANY_INFO.cin}</strong>
                 </div>
                 <div className="meta-box">
                   <span>Contact Mobile</span>
@@ -100,22 +91,28 @@ export function InformationPage({ onNavigateHome }) {
               </div>
             </div>
 
-            <div className="directors-stack">
-              {COMPANY_INFO.directors.map((director) => (
-                <article className="director-card" key={director.din}>
-                  <div className="director-head">
-                    <h3>{director.name}</h3>
-                    <span className="din-badge">DIN: {director.din}</span>
+            <div className="desks-stack">
+              {COMPANY_INFO.tradingDesks.map((desk) => (
+                <article className="desk-card" key={desk.id}>
+                  <div className="desk-head">
+                    <h3>{desk.name}</h3>
+                    <span className="desk-badge">{desk.badge}</span>
                   </div>
-                  <div className="director-details">
+                  <div className="desk-details">
                     <div>
-                      Role: <strong>{director.role}</strong>
+                      Focus: <strong>{desk.focus}</strong>
                     </div>
                     <div>
-                      Mobile: <strong>{director.mobile}</strong>
+                      Coverage: <strong>{desk.coverage}</strong>
                     </div>
                     <div>
-                      Email: <strong>{director.email}</strong>
+                      Assurance: <strong>{desk.settlement}</strong>
+                    </div>
+                    <div>
+                      Mobile: <strong>{desk.mobile}</strong>
+                    </div>
+                    <div>
+                      Email: <strong>{desk.email}</strong>
                     </div>
                   </div>
                 </article>

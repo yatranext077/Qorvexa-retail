@@ -113,28 +113,38 @@ a {
 .brand-wordmark strong {
   font-family: "Fraunces", Georgia, serif;
   font-size: 1.24rem;
-  letter-spacing: 0.08em;
-  color: #ffd166;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  color: #f0cf82;
 }
 
 .brand-wordmark span {
-  font-size: 0.66rem;
-  font-weight: 700;
-  letter-spacing: 0.14em;
-  color: rgba(255, 255, 255, 0.88);
+  font-size: 0.61rem;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  color: rgba(244, 247, 242, 0.84);
+  margin-top: 0.12rem;
 }
 
 .brand-mark-enhanced {
-  width: 50px;
-  height: 50px;
+  width: 48px;
+  height: 48px;
   display: inline-flex;
-  border-radius: 999px;
+  align-items: center;
+  justify-content: center;
+  border-radius: 12px;
+  border: 1px solid rgba(230, 194, 110, 0.45);
   box-shadow: 0 6px 18px rgba(0, 0, 0, 0.28);
+  background: #0b3320;
+  overflow: hidden;
+  flex-shrink: 0;
 }
 
-.brand-mark-enhanced svg {
+.brand-mark-enhanced img {
   width: 100%;
   height: 100%;
+  object-fit: cover;
+  display: block;
 }
 
 .primary-nav {
@@ -1556,7 +1566,7 @@ section[id] {
   font-size: 0.94rem;
 }
 
-/* Company Profile & Directors */
+/* Company Profile & Trading Desks */
 .company-layout {
   display: grid;
   grid-template-columns: 1.08fr 0.92fr;
@@ -1586,15 +1596,6 @@ section[id] {
 
 .company-card-head h3 {
   font-size: 1.35rem;
-}
-
-.cin-pill {
-  background: var(--teal-soft);
-  color: #0b556b;
-  font-size: 0.78rem;
-  font-weight: 700;
-  padding: 0.35rem 0.75rem;
-  border-radius: 999px;
 }
 
 .company-meta-grid {
@@ -1630,12 +1631,12 @@ section[id] {
   word-break: break-word;
 }
 
-.directors-stack {
+.desks-stack {
   display: grid;
   gap: 1.15rem;
 }
 
-.director-card {
+.desk-card {
   background: var(--surface-shade);
   border: 1px solid var(--border);
   border-left: 5px solid var(--amber);
@@ -1644,11 +1645,11 @@ section[id] {
   box-shadow: var(--shadow-sm);
 }
 
-.director-card:nth-child(2) {
+.desk-card:nth-child(2) {
   border-left-color: var(--coral);
 }
 
-.director-head {
+.desk-head {
   display: flex;
   justify-content: space-between;
   align-items: center;
@@ -1656,11 +1657,11 @@ section[id] {
   margin-bottom: 0.75rem;
 }
 
-.director-head h3 {
+.desk-head h3 {
   font-size: 1.15rem;
 }
 
-.din-badge {
+.desk-badge {
   background: var(--amber-soft);
   color: #8c4b00;
   font-size: 0.76rem;
@@ -1669,14 +1670,14 @@ section[id] {
   border-radius: 999px;
 }
 
-.director-details {
+.desk-details {
   display: grid;
   gap: 0.35rem;
   font-size: 0.9rem;
   color: var(--muted);
 }
 
-.director-details strong {
+.desk-details strong {
   color: var(--text);
 }
 
@@ -1898,19 +1899,39 @@ section[id] {
   border-bottom: 1px solid rgba(255, 255, 255, 0.14);
 }
 
+.footer-brand-lockup {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 0.75rem;
+}
+
+.footer-brand-mark {
+  width: 44px;
+  height: 44px;
+  border-radius: 11px;
+  border: 1px solid rgba(230, 194, 110, 0.42);
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.28);
+  object-fit: cover;
+  display: block;
+  flex-shrink: 0;
+}
+
 .footer-brand {
   display: block;
   font-family: "Fraunces", Georgia, serif;
-  font-size: 1.25rem;
-  color: #fff;
-  margin-bottom: 0.4rem;
+  font-size: 1.18rem;
+  letter-spacing: 0.1em;
+  color: #f0cf82;
+  line-height: 1.1;
 }
 
 .footer-legal {
-  font-size: 0.82rem;
-  font-weight: 700;
-  color: #ffd166;
-  margin-bottom: 0.55rem;
+  font-size: 0.62rem;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  color: rgba(244, 247, 242, 0.82);
+  margin-top: 0.18rem;
 }
 
 .footer-grid h4 {
